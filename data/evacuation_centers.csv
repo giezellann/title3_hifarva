@@ -1,0 +1,5 @@
+center_id,center_name,capacity,purok,lat,lon,has_water,has_toilet,has_power,has_health_room,condition
+EC-01,Buenasuerte Elementary School,250,Purok 4,8.503,125.971,1,1,1,1,Good
+EC-02,Barangay Covered Court,150,Purok 3,8.5005,125.97,1,1,0,0,Fair
+EC-03,Day Care Center,60,Purok 6,8.5055,125.968,1,0,0,0,Fair
+EC-04,Multi-Purpose Hall,120,Purok 5,8.504,125.974,1,1,1,0,Needs repair

@@ -1,0 +1,321 @@
+household_id,purok,hh_size,children,seniors,pwd,pregnant_lactating,house_material,dist_to_river_m,elevation_m,livelihood,lat,lon
+HH-0001,Purok 2,5,2,0,0,0,Light materials,177,27.2,Labor/Employed,8.500145,125.970447
+HH-0002,Purok 3,4,0,0,0,0,Light materials,298,27.7,Fishing,8.500157,125.972947
+HH-0003,Purok 6,6,2,0,0,0,Concrete,664,17.5,Small business,8.503035,125.974648
+HH-0004,Purok 5,4,1,0,0,1,Semi-concrete,463,29.2,Small business,8.503659,125.9705
+HH-0005,Purok 7,6,3,0,0,0,Concrete,830,3.9,Farming,8.50541,125.967862
+HH-0006,Purok 3,7,4,0,0,0,Semi-concrete,350,25.5,None/Dependent,8.498239,125.972375
+HH-0007,Purok 6,3,1,0,0,0,Semi-concrete,708,17.8,Farming,8.502678,125.973967
+HH-0008,Purok 2,5,1,0,0,0,Light materials,194,35.7,Labor/Employed,8.499587,125.970387
+HH-0009,Purok 7,6,2,0,0,0,Concrete,950,6.2,None/Dependent,8.504108,125.965786
+HH-0010,Purok 3,5,0,0,0,0,Light materials,161,33.8,Small business,8.500764,125.972716
+HH-0011,Purok 6,2,0,0,0,0,Semi-concrete,542,19.8,None/Dependent,8.503169,125.973208
+HH-0012,Purok 6,6,2,0,1,0,Concrete,725,12.7,Farming,8.503178,125.974999
+HH-0013,Purok 4,7,1,0,0,0,Semi-concrete,366,14.1,Farming,8.50287,125.968032
+HH-0014,Purok 2,3,1,0,0,0,Light materials,178,35.7,None/Dependent,8.499386,125.971056
+HH-0015,Purok 1,4,1,0,0,0,Light materials,44,36.4,None/Dependent,8.498982,125.967823
+HH-0016,Purok 1,2,1,1,0,0,Light materials,204,36.5,Labor/Employed,8.500881,125.968588
+HH-0017,Purok 7,5,1,1,0,0,Concrete,822,9.2,None/Dependent,8.506971,125.968733
+HH-0018,Purok 4,4,0,0,0,0,Semi-concrete,387,19.2,None/Dependent,8.502195,125.968422
+HH-0019,Purok 3,4,0,0,0,0,Semi-concrete,225,30.3,Farming,8.500052,125.974406
+HH-0020,Purok 4,2,1,0,0,0,Concrete,400,21.2,Fishing,8.50254,125.967065
+HH-0021,Purok 6,6,3,0,0,0,Semi-concrete,812,7.7,Labor/Employed,8.502578,125.974785
+HH-0022,Purok 3,6,2,1,0,0,Concrete,207,31.3,Labor/Employed,8.498876,125.973599
+HH-0023,Purok 1,5,2,0,0,0,Light materials,50,36.0,Farming,8.49903,125.969238
+HH-0024,Purok 3,5,1,0,1,0,Semi-concrete,313,30.2,Farming,8.49946,125.974454
+HH-0025,Purok 2,4,1,0,0,0,Light materials,106,33.2,Small business,8.499093,125.968972
+HH-0026,Purok 2,2,0,0,1,0,Semi-concrete,166,34.2,Labor/Employed,8.500547,125.971714
+HH-0027,Purok 3,3,0,0,0,0,Semi-concrete,227,31.5,Farming,8.499301,125.973137
+HH-0028,Purok 7,2,1,1,0,0,Concrete,893,10.3,Fishing,8.505676,125.96738
+HH-0029,Purok 3,4,1,0,0,1,Concrete,329,24.7,Labor/Employed,8.501066,125.97392
+HH-0030,Purok 6,5,1,1,0,0,Concrete,581,14.2,Fishing,8.502338,125.973303
+HH-0031,Purok 2,6,1,1,0,1,Light materials,160,37.2,Farming,8.497916,125.969761
+HH-0032,Purok 1,7,1,0,0,0,Semi-concrete,165,33.8,Farming,8.500343,125.967887
+HH-0033,Purok 1,5,4,0,0,0,Concrete,38,35.1,Labor/Employed,8.500636,125.967014
+HH-0034,Purok 4,7,4,0,0,0,Concrete,313,28.9,Labor/Employed,8.503538,125.967789
+HH-0035,Purok 6,4,1,0,0,0,Concrete,674,17.9,Labor/Employed,8.503137,125.973021
+HH-0036,Purok 4,4,2,0,0,0,Semi-concrete,351,26.0,Labor/Employed,8.503379,125.966771
+HH-0037,Purok 7,3,0,1,0,0,Concrete,896,2.0,Farming,8.50767,125.968443
+HH-0038,Purok 4,4,3,1,0,0,Semi-concrete,386,32.3,Fishing,8.502884,125.966852
+HH-0039,Purok 4,5,2,0,0,1,Light materials,377,25.2,Labor/Employed,8.501688,125.969003
+HH-0040,Purok 3,3,1,0,0,0,Semi-concrete,210,30.5,Labor/Employed,8.500649,125.972511
+HH-0041,Purok 2,7,3,0,0,1,Semi-concrete,178,32.9,Small business,8.500639,125.970837
+HH-0042,Purok 6,6,3,0,0,0,Semi-concrete,707,7.6,Small business,8.503398,125.974669
+HH-0043,Purok 1,7,0,0,0,1,Concrete,91,37.0,Farming,8.497398,125.968166
+HH-0044,Purok 4,5,2,0,0,0,Light materials,425,21.2,Labor/Employed,8.502279,125.96648
+HH-0045,Purok 5,4,1,0,0,0,Concrete,525,18.2,None/Dependent,8.502331,125.971346
+HH-0046,Purok 1,4,1,0,0,0,Light materials,102,35.5,None/Dependent,8.50086,125.969035
+HH-0047,Purok 4,2,0,0,0,0,Light materials,375,26.3,Farming,8.50327,125.969997
+HH-0048,Purok 5,4,2,0,0,0,Concrete,586,20.0,Farming,8.501882,125.970356
+HH-0049,Purok 6,7,4,1,0,0,Semi-concrete,705,11.7,Small business,8.503651,125.974189
+HH-0050,Purok 4,8,4,0,1,0,Concrete,180,35.5,,8.503504,125.967081
+HH-0051,Purok 7,5,2,0,0,0,Semi-concrete,772,8.9,Labor/Employed,8.504617,125.969278
+HH-0052,Purok 2,1,0,1,0,0,Semi-concrete,65,35.6,None/Dependent,8.5012,125.970289
+HH-0053,Purok 2,5,3,0,0,0,Concrete,151,29.9,Farming,8.500883,125.971048
+HH-0054,Purok 5,2,0,0,0,0,Concrete,562,19.5,Labor/Employed,8.501784,125.969673
+HH-0055,Purok 7,6,2,0,0,0,Semi-concrete,935,2.9,Farming,8.505366,125.967786
+HH-0056,Purok 1,3,1,0,1,0,Semi-concrete,24,39.8,Fishing,8.500583,125.969124
+HH-0057,Purok 6,3,1,0,0,0,Concrete,726,6.8,Labor/Employed,8.501388,125.974794
+HH-0058,Purok 7,6,3,1,0,0,Light materials,985,2.0,Farming,8.5061,125.96713
+HH-0059,Purok 3,5,1,0,0,0,Semi-concrete,304,25.7,Farming,8.499463,125.974505
+HH-0060,Purok 3,4,1,0,0,0,Semi-concrete,351,23.2,None/Dependent,8.500991,125.974311
+HH-0061,Purok 1,3,1,1,0,0,Semi-concrete,174,27.9,Farming,8.498122,125.969106
+HH-0062,Purok 2,2,0,0,0,0,Semi-concrete,195,31.9,None/Dependent,8.499998,125.970363
+HH-0063,Purok 6,5,2,0,0,0,Concrete,624,14.7,Farming,8.501742,125.973856
+HH-0064,Purok 7,5,2,0,0,0,Concrete,946,2.0,,8.506414,125.968693
+HH-0065,Purok 4,4,2,0,0,0,Concrete,308,29.5,Small business,8.501098,125.96787
+HH-0066,Purok 5,4,0,0,1,0,Semi-concrete,496,19.5,Farming,8.502883,125.97144
+HH-0067,Purok 5,2,1,0,0,0,Semi-concrete,369,26.4,Labor/Employed,8.502422,125.97217
+HH-0068,Purok 4,3,2,0,0,0,Semi-concrete,333,22.7,Labor/Employed,8.502169,125.96889
+HH-0069,Purok 6,5,0,0,1,0,Concrete,806,9.8,Labor/Employed,8.503475,125.972992
+HH-0070,Purok 3,4,0,1,0,0,Semi-concrete,253,32.5,Farming,8.500148,125.974836
+HH-0071,Purok 3,4,2,1,0,0,Semi-concrete,261,,Labor/Employed,8.500176,125.974285
+HH-0072,Purok 3,6,1,1,0,0,Light materials,248,32.2,Labor/Employed,8.499613,125.973852
+HH-0073,Purok 2,10,3,0,0,0,Semi-concrete,58,40.5,Labor/Employed,8.499932,125.971112
+HH-0074,Purok 5,5,2,0,0,1,Concrete,642,10.2,Small business,8.502759,125.971906
+HH-0075,Purok 2,1,0,1,0,0,Light materials,218,29.6,Farming,8.498814,125.970518
+HH-0076,Purok 4,5,1,1,0,0,Light materials,292,27.6,Small business,8.502542,125.967846
+HH-0077,Purok 1,3,1,0,0,0,Concrete,138,34.7,Fishing,8.499528,125.966556
+HH-0078,Purok 5,1,0,0,0,0,Light materials,545,14.6,None/Dependent,8.502857,125.971792
+HH-0079,Purok 1,4,2,0,0,0,Light materials,109,34.3,Labor/Employed,8.499965,125.96796
+HH-0080,Purok 1,4,1,1,0,0,Light materials,20,45.0,Labor/Employed,8.499851,125.969421
+HH-0081,Purok 7,2,1,0,0,0,Semi-concrete,931,2.0,Farming,8.505586,125.967954
+HH-0082,Purok 3,5,1,0,0,0,Semi-concrete,280,29.5,Labor/Employed,8.499194,125.973818
+HH-0083,Purok 3,3,1,0,0,0,Semi-concrete,186,30.4,Labor/Employed,8.501146,125.972977
+HH-0084,Purok 2,4,1,0,0,0,Light materials,74,41.2,None/Dependent,8.498659,125.971653
+HH-0085,Purok 7,5,2,0,0,0,Semi-concrete,932,2.0,Labor/Employed,8.504396,125.967984
+HH-0086,Purok 5,6,4,0,0,0,Light materials,466,24.0,None/Dependent,8.502009,125.968359
+HH-0087,Purok 4,1,0,0,0,1,Concrete,367,24.8,Fishing,8.501896,125.968221
+HH-0088,Purok 3,3,0,0,0,0,Semi-concrete,239,25.1,Fishing,8.499788,125.97419
+HH-0089,Purok 5,5,3,0,0,0,Concrete,677,14.4,Labor/Employed,8.501215,125.970198
+HH-0090,Purok 5,1,0,0,0,0,Concrete,340,,Fishing,8.502572,125.971004
+HH-0091,Purok 5,3,0,0,0,0,Semi-concrete,532,18.6,Small business,8.502219,125.97161
+HH-0092,Purok 6,2,0,0,0,0,Concrete,486,16.6,Labor/Employed,8.50373,125.974767
+HH-0093,Purok 5,3,0,0,0,0,Semi-concrete,455,29.0,None/Dependent,8.502857,125.970148
+HH-0094,Purok 6,4,0,0,1,0,Concrete,686,12.9,Farming,8.501269,125.972569
+HH-0095,Purok 7,8,1,0,0,0,Concrete,859,6.0,Farming,8.504593,125.968888
+HH-0096,Purok 5,2,0,0,0,0,Concrete,537,20.6,Farming,8.502173,125.970102
+HH-0097,Purok 3,3,0,0,0,0,Concrete,310,31.1,Farming,8.499014,125.974932
+HH-0098,Purok 3,3,1,1,0,0,Light materials,297,24.1,Farming,8.499298,125.975529
+HH-0099,Purok 6,4,0,0,0,0,Concrete,619,14.0,Farming,8.50281,125.97317
+HH-0100,Purok 1,3,1,0,0,0,Light materials,152,32.8,None/Dependent,8.500648,125.968038
+HH-0101,Purok 5,3,1,1,0,0,Concrete,492,19.8,Labor/Employed,8.502795,125.971609
+HH-0102,Purok 6,3,0,0,0,1,Concrete,678,10.1,Farming,8.502248,125.973934
+HH-0103,Purok 1,4,0,0,1,0,Light materials,80,35.3,Farming,8.498611,125.966772
+HH-0104,Purok 2,4,1,0,0,0,Light materials,190,33.2,Farming,8.501007,125.971896
+HH-0105,Purok 4,5,1,0,0,1,Concrete,446,26.2,None/Dependent,8.50277,125.966791
+HH-0106,Purok 3,8,3,0,0,0,Light materials,261,27.9,Farming,8.500497,125.974256
+HH-0107,Purok 4,5,1,1,0,0,Semi-concrete,457,24.0,Farming,8.500973,125.967507
+HH-0108,Purok 1,1,0,0,0,0,Semi-concrete,88,40.1,None/Dependent,8.501766,125.966844
+HH-0109,Purok 5,2,1,0,0,0,Light materials,616,13.4,Small business,8.502251,125.971632
+HH-0110,Purok 4,3,1,0,0,0,Concrete,449,24.4,Farming,8.502702,125.967328
+HH-0111,Purok 2,4,2,0,0,0,Semi-concrete,116,33.7,Fishing,8.50089,125.970716
+HH-0112,Purok 5,2,1,1,0,0,Concrete,450,24.3,None/Dependent,8.502046,125.969887
+HH-0113,Purok 2,3,0,0,0,0,Light materials,260,38.1,Farming,8.501268,125.970984
+HH-0114,Purok 5,2,0,1,0,0,Concrete,507,15.5,Farming,8.502832,125.971953
+HH-0115,Purok 3,3,2,0,0,0,Concrete,249,31.1,Labor/Employed,8.500157,125.974513
+HH-0116,Purok 7,7,1,0,0,0,Light materials,822,6.1,Farming,8.506348,125.967188
+HH-0117,Purok 1,4,0,0,0,0,Light materials,85,34.9,Small business,8.498757,125.96806
+HH-0118,Purok 3,5,2,0,0,0,Light materials,80,36.5,Labor/Employed,8.49985,125.975126
+HH-0119,Purok 2,5,1,0,0,0,Light materials,248,37.9,Labor/Employed,8.498063,125.972044
+HH-0120,Purok 2,5,1,0,1,0,Light materials,121,39.2,Farming,8.500563,125.970509
+HH-0121,Purok 2,2,0,0,0,0,Semi-concrete,123,28.8,Fishing,8.50175,125.970289
+HH-0122,Purok 1,2,1,0,0,0,Light materials,20,36.4,Fishing,8.500754,125.967738
+HH-0123,Purok 4,4,0,0,0,0,Semi-concrete,303,21.5,Fishing,8.501184,125.967172
+HH-0124,Purok 5,2,0,0,0,0,Concrete,591,13.0,Farming,8.50164,125.971231
+HH-0125,Purok 1,2,1,0,0,0,Semi-concrete,67,44.3,Labor/Employed,8.49959,125.967692
+HH-0126,Purok 3,5,2,0,0,0,Concrete,288,31.2,Fishing,8.499994,125.97243
+HH-0127,Purok 6,2,0,0,0,0,Concrete,671,12.5,Farming,8.50371,125.973071
+HH-0128,Purok 4,2,0,0,0,0,Semi-concrete,363,24.1,Farming,8.501488,125.968409
+HH-0129,Purok 4,4,0,1,0,0,Concrete,453,20.4,None/Dependent,8.503587,125.968679
+HH-0130,Purok 3,6,1,1,0,0,Concrete,332,30.2,Farming,8.500302,125.972877
+HH-0131,Purok 4,8,2,0,0,0,Light materials,238,28.0,Farming,8.503102,125.966781
+HH-0132,Purok 5,5,1,0,0,0,Concrete,564,20.1,None/Dependent,8.502056,125.970441
+HH-0133,Purok 3,4,1,0,0,0,Semi-concrete,309,24.8,Labor/Employed,8.499486,125.97419
+HH-0134,Purok 2,1,0,1,0,0,Semi-concrete,129,32.2,Labor/Employed,8.500549,125.971628
+HH-0135,Purok 5,4,2,0,0,1,Semi-concrete,549,19.3,Small business,8.50204,125.971592
+HH-0136,Purok 6,5,2,1,0,0,Semi-concrete,556,19.9,Farming,8.503086,125.973741
+HH-0137,Purok 6,4,0,1,0,0,Semi-concrete,679,15.7,Fishing,8.502655,125.97493
+HH-0138,Purok 3,2,0,0,0,0,Concrete,284,27.3,Small business,8.50073,125.974526
+HH-0139,Purok 5,4,0,0,0,1,Light materials,506,24.4,Farming,8.503202,125.971565
+HH-0140,Purok 3,4,2,0,1,0,Semi-concrete,221,30.3,None/Dependent,8.499844,125.972941
+HH-0141,Purok 3,2,1,0,0,0,Light materials,230,34.6,Fishing,8.498823,125.975769
+HH-0142,Purok 4,6,4,0,0,0,Concrete,372,20.4,Farming,8.50175,125.968163
+HH-0143,Purok 1,4,1,1,0,0,Concrete,176,34.0,Farming,8.500035,125.967677
+HH-0144,Purok 1,6,1,0,0,0,Concrete,92,41.6,Farming,8.499472,125.967945
+HH-0145,Purok 7,7,3,0,0,1,Semi-concrete,921,2.0,Fishing,8.503857,125.967554
+HH-0146,Purok 3,4,1,1,0,0,Semi-concrete,335,22.1,,8.498677,125.974461
+HH-0147,Purok 1,2,1,0,0,0,Semi-concrete,187,31.0,Small business,8.498038,125.966065
+HH-0148,Purok 7,2,0,0,0,0,Concrete,935,4.7,None/Dependent,8.504437,125.967481
+HH-0149,Purok 4,6,1,1,0,0,Concrete,387,25.6,Farming,8.505038,125.969694
+HH-0150,Purok 6,7,1,0,0,0,Light materials,708,13.3,None/Dependent,8.50255,125.97358
+HH-0151,Purok 3,7,1,0,0,0,Concrete,314,25.8,Labor/Employed,8.498076,125.972792
+HH-0152,Purok 1,5,1,0,0,0,Light materials,21,40.0,,8.497823,125.969334
+HH-0153,Purok 7,1,0,0,0,1,Concrete,901,4.4,Farming,8.504379,125.968285
+HH-0154,Purok 1,7,2,1,0,0,Concrete,48,37.3,Labor/Employed,8.500357,125.968055
+HH-0155,Purok 7,1,0,0,0,0,Concrete,927,2.6,,8.504798,125.966991
+HH-0156,Purok 7,3,1,0,0,0,Light materials,915,2.0,Farming,8.50573,125.967927
+HH-0157,Purok 2,4,1,0,0,0,Light materials,153,33.8,Labor/Employed,8.499174,125.971549
+HH-0158,Purok 2,6,1,0,0,0,Light materials,62,32.4,None/Dependent,8.498976,125.970052
+HH-0159,Purok 7,7,3,0,0,0,Semi-concrete,1020,2.0,Fishing,8.505708,125.96806
+HH-0160,Purok 2,4,1,0,1,0,Semi-concrete,20,35.6,Farming,8.500768,125.972237
+HH-0161,Purok 5,2,0,1,0,0,Semi-concrete,494,23.2,Farming,8.501632,125.971358
+HH-0162,Purok 1,5,2,1,0,0,Semi-concrete,69,32.5,Labor/Employed,8.499556,125.969583
+HH-0163,Purok 5,4,0,0,0,0,Light materials,507,19.1,Labor/Employed,8.502001,125.969467
+HH-0164,Purok 5,3,0,0,0,1,Concrete,416,25.4,Farming,8.503219,125.970692
+HH-0165,Purok 3,6,1,1,0,0,Semi-concrete,385,25.2,Labor/Employed,8.499603,125.973806
+HH-0166,Purok 4,4,0,0,0,0,Concrete,443,25.7,Fishing,8.501479,125.967055
+HH-0167,Purok 7,2,0,1,0,0,Semi-concrete,847,9.1,Small business,8.503603,125.96627
+HH-0168,Purok 6,6,1,0,1,0,Semi-concrete,678,17.5,Farming,8.501596,125.975676
+HH-0169,Purok 1,6,1,0,0,1,Light materials,77,34.5,None/Dependent,8.499597,125.969556
+HH-0170,Purok 2,4,1,0,1,0,Light materials,168,34.4,Fishing,8.500924,125.970408
+HH-0171,Purok 7,2,1,1,0,0,Concrete,929,2.0,Small business,8.504869,125.966854
+HH-0172,Purok 3,6,2,0,0,0,Concrete,326,21.9,Farming,8.498748,125.974172
+HH-0173,Purok 4,3,1,0,0,0,Concrete,445,25.7,Farming,8.501906,125.967721
+HH-0174,Purok 7,4,1,0,0,0,Semi-concrete,1003,2.0,Farming,8.505999,125.96924
+HH-0175,Purok 1,5,1,0,0,0,Light materials,132,39.7,Small business,8.500131,125.968395
+HH-0176,Purok 3,4,0,0,0,0,Light materials,86,34.8,Farming,8.500265,125.97444
+HH-0177,Purok 1,2,0,0,0,0,Light materials,20,42.7,Labor/Employed,8.499871,125.968436
+HH-0178,Purok 1,7,5,1,1,0,Concrete,166,35.7,Fishing,8.500998,125.967385
+HH-0179,Purok 2,7,0,1,0,0,Light materials,129,36.6,Farming,8.499197,125.97026
+HH-0180,Purok 5,3,1,1,0,0,Concrete,555,19.2,Farming,8.503197,125.97138
+HH-0181,Purok 3,3,1,0,0,1,Light materials,256,30.0,Labor/Employed,8.499314,125.973296
+HH-0182,Purok 3,2,0,0,0,0,Concrete,284,26.6,Small business,8.499248,125.973359
+HH-0183,Purok 1,5,2,0,0,0,Concrete,55,40.3,None/Dependent,8.499298,125.967633
+HH-0184,Purok 6,5,1,0,0,1,Concrete,876,2.9,Labor/Employed,8.503271,125.975443
+HH-0185,Purok 6,3,0,0,0,0,Light materials,603,21.3,Farming,8.503973,125.972851
+HH-0186,Purok 1,6,3,0,0,0,Semi-concrete,156,35.7,Labor/Employed,8.499256,125.968816
+HH-0187,Purok 2,5,1,0,0,0,Light materials,107,39.8,Farming,8.50031,125.971599
+HH-0188,Purok 6,3,0,1,0,0,Concrete,742,8.6,None/Dependent,8.502783,125.97135
+HH-0189,Purok 3,4,0,0,0,0,Semi-concrete,111,41.3,Labor/Employed,8.501116,125.973908
+HH-0190,Purok 3,2,1,1,0,0,Concrete,451,24.3,Labor/Employed,8.500953,125.974009
+HH-0191,Purok 4,4,1,1,0,0,Concrete,437,27.1,Labor/Employed,8.501661,125.968186
+HH-0192,Purok 1,3,1,0,0,0,Semi-concrete,95,39.6,Labor/Employed,8.497662,125.969013
+HH-0193,Purok 4,4,2,0,0,0,Semi-concrete,358,30.1,Farming,8.501485,125.967144
+HH-0194,Purok 2,4,2,0,0,0,Concrete,331,22.1,Farming,8.49872,125.971877
+HH-0195,Purok 7,4,1,1,0,0,Light materials,900,7.8,Fishing,8.503115,125.965831
+HH-0196,Purok 5,6,2,0,0,0,Concrete,534,18.5,Labor/Employed,8.503971,125.971121
+HH-0197,Purok 5,3,0,0,1,0,Concrete,636,15.1,Labor/Employed,8.502774,125.970697
+HH-0198,Purok 7,4,1,0,0,0,Light materials,1025,2.0,Farming,8.503513,125.966794
+HH-0199,Purok 3,3,0,0,0,0,Semi-concrete,267,29.8,Fishing,8.499436,125.973032
+HH-0200,Purok 1,7,4,0,0,1,Light materials,140,37.1,Labor/Employed,8.501182,125.970206
+HH-0201,Purok 7,3,1,0,1,0,Concrete,877,2.0,Labor/Employed,8.504677,125.968052
+HH-0202,Purok 2,6,2,0,0,0,Semi-concrete,254,33.4,Farming,8.498789,125.96935
+HH-0203,Purok 1,2,0,1,1,0,Light materials,47,36.0,Farming,8.500624,125.967924
+HH-0204,Purok 7,4,1,0,0,0,Concrete,875,2.2,Farming,8.505835,125.967402
+HH-0205,Purok 6,4,1,0,0,0,Semi-concrete,617,14.4,None/Dependent,8.502383,125.973327
+HH-0206,Purok 7,4,3,0,0,0,Light materials,982,2.0,Farming,8.503896,125.968277
+HH-0207,Purok 6,1,0,0,1,0,Semi-concrete,799,10.4,Labor/Employed,8.502629,125.974722
+HH-0208,Purok 4,6,2,1,0,0,Semi-concrete,400,27.9,Small business,8.503594,125.969104
+HH-0209,Purok 3,3,1,1,0,0,Semi-concrete,268,25.0,Farming,8.49953,125.974575
+HH-0210,Purok 3,4,0,0,0,0,Light materials,378,18.4,Labor/Employed,8.499293,125.974758
+HH-0211,Purok 6,5,2,1,0,0,Semi-concrete,704,14.1,Labor/Employed,8.503987,125.974784
+HH-0212,Purok 2,5,0,0,0,0,Semi-concrete,150,32.8,Labor/Employed,8.499996,125.970591
+HH-0213,Purok 2,1,0,0,0,0,Light materials,199,28.1,Fishing,8.501044,125.970351
+HH-0214,Purok 1,2,1,0,0,1,Semi-concrete,40,38.9,Farming,8.499186,125.968719
+HH-0215,Purok 5,3,0,1,0,0,Semi-concrete,425,18.7,Small business,8.500662,125.971715
+HH-0216,Purok 1,3,2,0,0,0,Light materials,31,39.4,Labor/Employed,8.501021,125.968044
+HH-0217,Purok 4,2,1,1,0,0,Light materials,229,33.6,Small business,8.501803,125.967265
+HH-0218,Purok 5,9,2,0,1,0,Semi-concrete,517,15.5,Fishing,8.502794,125.969411
+HH-0219,Purok 2,5,3,0,0,0,Semi-concrete,83,31.6,Small business,8.49914,125.971787
+HH-0220,Purok 2,4,0,0,0,0,Semi-concrete,105,37.5,Small business,8.500341,125.971481
+HH-0221,Purok 3,6,3,0,0,0,Light materials,220,31.8,Small business,8.499266,125.972019
+HH-0222,Purok 1,4,1,1,0,0,Light materials,216,34.5,Fishing,8.499382,125.967846
+HH-0223,Purok 1,1,0,1,0,0,Semi-concrete,71,39.0,Farming,8.500762,125.967997
+HH-0224,Purok 1,4,0,0,1,0,Light materials,20,39.1,None/Dependent,8.500334,125.967639
+HH-0225,Purok 6,3,1,0,0,0,Concrete,713,,Small business,8.504133,125.974948
+HH-0226,Purok 6,2,0,0,0,0,Semi-concrete,750,15.2,,8.5018,125.974478
+HH-0227,Purok 2,3,0,1,0,0,Concrete,145,30.3,Fishing,8.498506,125.972203
+HH-0228,Purok 3,2,0,1,0,0,Light materials,375,27.1,Labor/Employed,8.50024,125.974427
+HH-0229,Purok 5,2,0,1,1,0,Concrete,661,9.1,Labor/Employed,8.501975,125.970299
+HH-0230,Purok 2,4,1,0,0,0,Semi-concrete,201,34.9,Labor/Employed,8.498584,125.971452
+HH-0231,Purok 1,6,3,0,0,1,Light materials,155,31.3,Fishing,8.499562,125.967389
+HH-0232,Purok 3,6,1,1,0,0,Semi-concrete,368,24.6,None/Dependent,8.501162,125.973671
+HH-0233,Purok 2,5,1,0,0,0,Light materials,187,31.9,None/Dependent,8.500212,125.970048
+HH-0234,Purok 1,3,1,1,0,0,Light materials,100,35.8,None/Dependent,8.500888,125.968094
+HH-0235,Purok 4,3,1,0,1,0,Semi-concrete,339,27.1,Farming,8.5024,125.968429
+HH-0236,Purok 6,5,1,0,0,0,Light materials,664,10.1,Farming,8.502775,125.97336
+HH-0237,Purok 1,7,2,0,0,0,Semi-concrete,118,39.3,Fishing,8.500398,125.967094
+HH-0238,Purok 1,6,2,0,0,0,Light materials,21,39.5,Farming,8.499898,125.96721
+HH-0239,Purok 4,4,3,1,1,0,Semi-concrete,359,25.0,Labor/Employed,8.502737,125.966842
+HH-0240,Purok 7,3,1,0,0,0,Concrete,854,2.0,Farming,8.504622,125.968216
+HH-0241,Purok 5,2,0,0,0,1,Light materials,591,13.6,None/Dependent,8.503342,125.97011
+HH-0242,Purok 2,6,2,1,0,0,Semi-concrete,187,35.5,Small business,8.501559,125.97021
+HH-0243,Purok 3,4,2,1,0,0,Light materials,265,24.8,Small business,8.498868,125.972263
+HH-0244,Purok 7,3,1,1,0,0,Concrete,956,2.0,None/Dependent,8.504687,125.967494
+HH-0245,Purok 7,5,1,0,0,0,Light materials,983,2.0,Farming,8.50571,125.968734
+HH-0246,Purok 4,7,2,0,0,0,Semi-concrete,296,22.6,Farming,8.502631,125.968843
+HH-0247,Purok 4,7,2,0,0,0,Semi-concrete,440,20.9,Farming,8.503809,125.969769
+HH-0248,Purok 5,3,0,1,0,0,Light materials,564,16.2,Farming,8.502666,125.971182
+HH-0249,Purok 3,9,2,1,0,0,Semi-concrete,306,25.0,Farming,8.499915,125.972644
+HH-0250,Purok 2,4,0,0,0,0,Light materials,113,32.4,Labor/Employed,8.49947,125.971501
+HH-0251,Purok 2,4,1,0,0,0,Semi-concrete,167,30.7,None/Dependent,8.500789,125.969319
+HH-0252,Purok 1,2,0,0,1,0,Light materials,94,35.6,Small business,8.500944,125.967428
+HH-0253,Purok 4,3,0,0,0,0,Concrete,445,22.5,Farming,8.502607,125.968341
+HH-0254,Purok 2,3,0,0,0,0,Light materials,178,32.4,Fishing,8.499124,125.971338
+HH-0255,Purok 4,4,2,0,0,0,Light materials,293,28.0,Small business,8.502656,125.967112
+HH-0256,Purok 1,4,1,0,0,0,Light materials,84,33.0,Labor/Employed,8.500243,125.96837
+HH-0257,Purok 6,5,4,0,0,0,Semi-concrete,659,13.7,Farming,8.502344,125.975148
+HH-0258,Purok 2,3,2,1,0,0,Semi-concrete,120,33.0,Labor/Employed,8.499456,125.971128
+HH-0259,Purok 2,4,0,0,1,1,Semi-concrete,225,31.8,Fishing,8.499209,125.96989
+HH-0260,Purok 7,3,0,0,1,0,Light materials,926,5.1,Fishing,8.504698,125.967559
+HH-0261,Purok 4,3,1,0,0,0,Light materials,442,24.9,Labor/Employed,8.502394,125.964795
+HH-0262,Purok 2,5,2,0,0,0,Light materials,239,31.5,None/Dependent,8.500288,125.970552
+HH-0263,Purok 2,4,1,0,0,0,Light materials,78,35.8,Small business,8.500257,125.969221
+HH-0264,Purok 1,3,1,0,1,0,Semi-concrete,186,32.8,None/Dependent,8.50012,125.968435
+HH-0265,Purok 7,7,1,0,0,0,Semi-concrete,863,2.1,Small business,8.503091,125.967566
+HH-0266,Purok 6,3,0,0,0,0,Concrete,953,2.0,Farming,8.502835,125.973019
+HH-0267,Purok 4,4,1,0,0,0,Semi-concrete,404,23.5,Farming,8.501094,125.968822
+HH-0268,Purok 5,5,2,0,0,0,Light materials,496,22.9,Labor/Employed,8.502119,125.971277
+HH-0269,Purok 3,4,1,0,0,0,Concrete,285,22.2,None/Dependent,8.499531,125.97195
+HH-0270,Purok 5,4,2,0,0,0,Light materials,506,18.0,Labor/Employed,8.50221,125.970364
+HH-0271,Purok 6,7,1,0,0,0,Semi-concrete,686,14.9,Labor/Employed,8.501481,125.974292
+HH-0272,Purok 1,4,0,0,0,0,Semi-concrete,20,37.0,Labor/Employed,8.500881,125.969373
+HH-0273,Purok 6,1,0,0,0,0,Semi-concrete,746,6.5,Small business,8.501576,125.97419
+HH-0274,Purok 3,2,1,0,0,0,Semi-concrete,298,27.9,Small business,8.4999,125.974641
+HH-0275,Purok 4,7,4,0,0,0,Semi-concrete,376,21.7,Fishing,8.503221,125.968146
+HH-0276,Purok 2,3,0,0,0,0,Light materials,126,36.8,Farming,8.499936,125.971585
+HH-0277,Purok 1,3,1,0,0,0,Light materials,20,39.1,Farming,8.500683,125.967543
+HH-0278,Purok 2,7,2,0,0,1,Concrete,217,31.0,Labor/Employed,8.500283,125.970632
+HH-0279,Purok 5,3,0,1,0,0,Concrete,520,19.7,Farming,8.502995,125.970868
+HH-0280,Purok 3,10,3,0,0,1,Light materials,252,32.7,Farming,8.498576,125.974598
+HH-0281,Purok 6,5,3,0,1,0,Light materials,730,7.1,Farming,8.503315,125.972785
+HH-0282,Purok 3,7,2,0,0,0,Concrete,379,30.2,Labor/Employed,8.49984,125.9741
+HH-0283,Purok 3,8,3,1,0,0,Semi-concrete,226,29.7,Labor/Employed,8.500418,125.974211
+HH-0284,Purok 6,3,1,0,0,0,Light materials,724,6.8,Fishing,8.50254,125.972438
+HH-0285,Purok 5,3,1,0,0,0,Light materials,493,,Farming,8.501019,125.97075
+HH-0286,Purok 1,2,1,0,0,0,Semi-concrete,142,37.5,None/Dependent,8.499898,125.968689
+HH-0287,Purok 1,5,2,1,0,0,Semi-concrete,176,36.0,Labor/Employed,8.5011,125.967896
+HH-0288,Purok 1,4,0,0,0,0,Concrete,106,39.3,Small business,8.499351,125.965368
+HH-0289,Purok 2,5,2,0,0,0,Semi-concrete,176,28.8,Farming,8.500534,125.972307
+HH-0290,Purok 6,5,3,1,1,0,Concrete,612,15.8,Small business,8.501256,125.972957
+HH-0291,Purok 7,4,0,0,0,0,Semi-concrete,857,6.4,Labor/Employed,8.505152,125.969154
+HH-0292,Purok 6,5,2,0,0,0,Semi-concrete,687,11.1,Fishing,8.503209,125.973854
+HH-0293,Purok 4,6,1,0,0,0,Semi-concrete,369,22.7,Labor/Employed,8.502798,125.966185
+HH-0294,Purok 6,3,0,0,0,0,Concrete,824,8.2,None/Dependent,8.501047,125.973557
+HH-0295,Purok 7,8,2,0,1,0,Semi-concrete,970,2.0,Labor/Employed,8.503799,125.966848
+HH-0296,Purok 4,4,2,0,0,0,Semi-concrete,452,23.5,Farming,8.50401,125.967241
+HH-0297,Purok 7,3,0,0,0,0,Light materials,864,3.1,Farming,8.50605,125.967301
+HH-0298,Purok 7,7,2,1,0,0,Semi-concrete,958,3.9,Labor/Employed,8.503783,125.967361
+HH-0299,Purok 3,2,0,0,0,0,Light materials,299,32.2,None/Dependent,8.500253,125.973773
+HH-0300,Purok 6,3,1,1,0,1,Light materials,659,13.6,Farming,8.500439,125.973855
+HH-0301,Purok 3,3,2,1,0,1,Semi-concrete,309,31.0,Labor/Employed,8.498929,125.974541
+HH-0302,Purok 5,3,0,1,0,0,Light materials,579,14.6,Farming,8.500595,125.970044
+HH-0303,Purok 1,6,3,0,0,0,Light materials,183,34.9,Labor/Employed,8.499197,125.967712
+HH-0304,Purok 2,3,0,0,0,0,Light materials,100,33.9,Farming,8.500069,125.971925
+HH-0305,Purok 1,3,1,1,0,1,Light materials,101,37.4,Farming,8.500757,125.967638
+HH-0306,Purok 5,5,1,0,0,0,Semi-concrete,499,18.5,Labor/Employed,8.503782,125.971892
+HH-0307,Purok 1,3,1,0,0,1,Light materials,151,33.1,Farming,8.499434,125.968445
+HH-0308,Purok 2,4,0,0,0,0,Light materials,175,32.8,Farming,8.500254,125.971121
+HH-0309,Purok 6,7,3,0,0,0,Concrete,756,15.4,Labor/Employed,8.502058,125.974361
+HH-0310,Purok 2,5,1,0,1,0,Semi-concrete,52,39.6,Labor/Employed,8.50145,125.971635
+HH-0311,Purok 1,4,1,0,0,1,Semi-concrete,190,28.8,Farming,8.499837,125.968036
+HH-0312,Purok 1,4,1,0,1,0,Semi-concrete,52,40.3,Small business,8.500733,125.96862
+HH-0313,Purok 2,4,0,0,0,0,Light materials,173,33.7,None/Dependent,8.50079,125.971016
+HH-0314,Purok 2,5,2,0,0,0,Light materials,20,42.1,Farming,8.499869,125.973489
+HH-0315,Purok 1,2,1,1,0,0,Semi-concrete,161,33.1,Labor/Employed,8.499044,125.969105
+HH-0316,Purok 7,4,1,0,0,0,Semi-concrete,948,2.0,None/Dependent,8.504527,125.969454
+HH-0317,Purok 7,4,1,0,0,0,Concrete,863,6.1,Labor/Employed,8.504816,125.967735
+HH-0318,Purok 2,5,1,0,0,0,Semi-concrete,132,33.0,Labor/Employed,8.501088,125.970752
+HH-0319,Purok 6,6,4,1,0,0,Light materials,784,15.9,Small business,8.502747,125.973594
+HH-0320,Purok 4,5,2,0,0,0,Semi-concrete,333,30.5,Farming,8.503588,125.967644

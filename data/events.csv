@@ -1,0 +1,13 @@
+event_id,event_name,hazard_type,event_date,rainfall_mm
+EV-01,Typhoon/Flood (Sep 2019),Typhoon/Flood,2019-09-01,206.0
+EV-02,Heavy rain (Mar 2021),Heavy rain,2021-03-03,97.0
+EV-03,Heavy rain (Jan 2022),Heavy rain,2022-01-24,100.0
+EV-04,Typhoon/Flood (May 2022),Typhoon/Flood,2022-05-13,391.0
+EV-05,Flood (Oct 2022),Flood,2022-10-05,160.0
+EV-06,Heavy rain (Aug 2023),Heavy rain,2023-08-12,108.0
+EV-07,Heavy rain (Sep 2023),Heavy rain,2023-09-05,109.0
+EV-08,Typhoon/Flood (Mar 2024),Typhoon/Flood,2024-03-18,283.0
+EV-09,Typhoon/Flood (Jan 2025),Typhoon/Flood,2025-01-29,224.0
+EV-10,Flood (Feb 2025),Flood,2025-02-02,171.0
+EV-11,Flood (Mar 2025),Flood,2025-03-09,173.0
+EV-12,Flood (Jun 2025),Flood,2025-06-06,144.0
